@@ -17,3 +17,16 @@ Descrição do objetivo do sistema desenvolvido para Chamados do HelpDesk.
 1. Clone este repositório:
    ```bash
    git clone https://github.com/Rogeriojdf/projeto-helpdesk-docker.git
+2. Execute o comando de construção e inicialização:PowerShell
+    
+    ```bash
+    docker compose up -d --build
+    ```
+    
+3. Aguarde a finalização do build e verifique se ambos os contêineres estão ativos:PowerShell
+    
+    ```bash
+    docker compose ps
+    ```
+    
+    *(Os contêineres `helpdesk_web` e `helpdesk_db` devem aparecer com status **`Up`**).*
