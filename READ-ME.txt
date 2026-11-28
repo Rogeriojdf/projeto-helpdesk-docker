@@ -1,0 +1,19 @@
+# 🚀 Crie o Projeto_helpdesk_docker
+
+Descrição do objetivo do sistema desenvolvido para Chamados do HelpDesk.
+
+## 🛠️ Tecnologias Utilizadas
+* PHP 8.2 / Apache (ou Node.js / HTML / CSS / JS)
+* MySQL 8.0
+* Docker & Docker Compose
+
+## 🐳 Como executar o projeto com Docker
+
+### Pré-requisitos
+* Docker Desktop instalado e em execução.
+* Certifique-se de que serviços locais (XAMPP, WAMP, Laragon) estejam parados para evitar conflito nas portas `8080` e `3306`.
+
+### Passo a passo
+1. Clone este repositório:
+   ```bash
+   git clone https://github.com/Rogeriojdf/projeto-helpdesk-docker.git
